@@ -20,3 +20,11 @@ python src/run_sql_pipeline.py
 python src/analyze_and_plot.py
 python tests/test_pipeline.py
 
+
+## Student & Project Information
+- **Student Name:** Hirdyansh Goyal
+- **Roll Number:** 2500320100570
+- **Branch / Section:** CSE / 19 (2nd Year)
+- **Institution:** ABES Engineering College, Ghaziabad
+- **Project:** Project No. 27 - IT Help-Desk Ticket Analysis
+- **GitHub Repository:** https://github.com/hirdyanshg/HCL-PROJECTS-2ND-YEAR
